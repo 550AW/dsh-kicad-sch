@@ -1,0 +1,82 @@
+[
+    {
+        "case":  "vec_rename_hi",
+        "root":  "vec_rename_hi/root.kicad_sch",
+        "net":  "vec_rename_hi/vec_rename_hi.net"
+    },
+    {
+        "case":  "vec_pin_driver",
+        "root":  "vec_pin_driver/root.kicad_sch",
+        "net":  "vec_pin_driver/vec_pin_driver.net"
+    },
+    {
+        "case":  "vec_subset",
+        "root":  "vec_subset/root.kicad_sch",
+        "net":  "vec_subset/vec_subset.net"
+    },
+    {
+        "case":  "group_flat_rename",
+        "root":  "group_flat_rename/root.kicad_sch",
+        "net":  "group_flat_rename/group_flat_rename.net"
+    },
+    {
+        "case":  "group_nested_rename",
+        "root":  "group_nested_rename/root.kicad_sch",
+        "net":  "group_nested_rename/group_nested_rename.net"
+    },
+    {
+        "case":  "group_prefix_bare",
+        "root":  "group_prefix_bare/group_prefix_bare.kicad_sch",
+        "net":  "group_prefix_bare/group_prefix_bare.net"
+    },
+    {
+        "case":  "global_same",
+        "root":  "global_same/global_same.kicad_sch",
+        "net":  "global_same/global_same.net"
+    },
+    {
+        "case":  "global_other",
+        "root":  "global_other/global_other.kicad_sch",
+        "net":  "global_other/global_other.net"
+    },
+    {
+        "case":  "global_prefixed",
+        "root":  "global_prefixed/global_prefixed.kicad_sch",
+        "net":  "global_prefixed/global_prefixed.net"
+    },
+    {
+        "case":  "global_child",
+        "root":  "global_child/root.kicad_sch",
+        "net":  "global_child/global_child.net"
+    },
+    {
+        "case":  "global_child_sep",
+        "root":  "global_child_sep/root.kicad_sch",
+        "net":  "global_child_sep/global_child_sep.net"
+    },
+    {
+        "case":  "multi_bus",
+        "root":  "multi_bus/multi_bus.kicad_sch",
+        "net":  "multi_bus/multi_bus.net"
+    },
+    {
+        "case":  "multi_bus_rev",
+        "root":  "multi_bus_rev/multi_bus_rev.kicad_sch",
+        "net":  "multi_bus_rev/multi_bus_rev.net"
+    },
+    {
+        "case":  "multi_bus_global",
+        "root":  "multi_bus_global/multi_bus_global.kicad_sch",
+        "net":  "multi_bus_global/multi_bus_global.net"
+    },
+    {
+        "case":  "alias",
+        "root":  "alias/alias.kicad_sch",
+        "net":  "alias/alias.net"
+    },
+    {
+        "case":  "local_same",
+        "root":  "local_same/local_same.kicad_sch",
+        "net":  "local_same/local_same.net"
+    }
+]

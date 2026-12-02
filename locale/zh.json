@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "KiCad 原理图解析",
+    "description": "解析 KiCad 的 .kicad_sch 与旧版 .sch，默认沿子图加载整份设计，并先把 Altium .SchDoc 图纸转换成 KiCad 再解析。提供四个工具：kicad_sch_read（元件、网络、标签、问题清单；pages 可选 design/root）、kicad_sch_render（画成 SVG；sheet 选页）、kicad_sch_export（写 .net 网表与 _bom.csv BOM）、altium_to_kicad（用插件内自带的 altium2kicad 与 Perl 做转换）。连接关系由导线与引脚坐标重新计算，无需安装 KiCad。已对照 KiCad 官方 QA 网表验证：单文件套件 10/10 项检查，整份设计 24/24。总线遵循 KiCad 语义：向量成员按升序索引跨页配对，成组成员按本地名配对（含 KiCad 的平铺索引回退），同时跨多条总线的网络取后声明总线的成员名，落在总线成员上的全局标签或全局电源引脚会把该成员重命名为驱动名。不转换 Altium 的 .SchLib/.PcbLib 库文件，只接受 .SchDoc/.PcbDoc 设计文件。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

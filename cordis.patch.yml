@@ -1,0 +1,4 @@
+- insert:
+    - id: kicad-sch
+      name: 'kicad-sch'
+      config: {}

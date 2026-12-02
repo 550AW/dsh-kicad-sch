@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "KiCad schematic reader",
+    "description": "Reads KiCad .kicad_sch and legacy .sch files, following the sheet hierarchy by default, and converts Altium .SchDoc drawings to KiCad first. Adds kicad_sch_read (components, nets, labels, problems; pages design|root), kicad_sch_render (SVG plot; sheet selects a page), kicad_sch_export (.net netlist and {name}_bom.csv), and altium_to_kicad (conversion through the bundled altium2kicad and Perl). Connectivity is recomputed from wire and pin geometry, so KiCad itself does not need to be installed. Verified against KiCad's QA netlists: 10/10 checks in the single-file suite and 24/24 whole-design cases. Bus semantics follow KiCad: vector members pair by ascending index across sheet pins, group members pair by local name with KiCad's flat-index fallback, a net bridging several buses takes the last bus's member name, and a global label or global power pin renames the bus member it lands on. Altium .SchLib/.PcbLib libraries are rejected (only .SchDoc/.PcbDoc design files are converted).",
+    "detail": "docs/DETAIL.md"
+  }
+}
