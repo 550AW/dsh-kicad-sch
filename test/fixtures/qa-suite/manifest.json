@@ -1,0 +1,255 @@
+[
+  {
+    "case": "bus_connection",
+    "rootSch": "bus_connection/bus_connection.kicad_sch",
+    "net": "bus_connection/bus_connection.net",
+    "schematics": 4,
+    "nested": false
+  },
+  {
+    "case": "bus_entries",
+    "rootSch": "bus_entries/bus_entries.kicad_sch",
+    "net": "bus_entries/bus_entries.net",
+    "schematics": 1,
+    "nested": false
+  },
+  {
+    "case": "bus_junctions",
+    "rootSch": "bus_junctions/bus_junctions.kicad_sch",
+    "net": "bus_junctions/bus_junctions.net",
+    "schematics": 1,
+    "nested": false
+  },
+  {
+    "case": "complex_hierarchy",
+    "rootSch": "complex_hierarchy/complex_hierarchy.kicad_sch",
+    "net": "complex_hierarchy/complex_hierarchy.net",
+    "schematics": 2,
+    "nested": false
+  },
+  {
+    "case": "complex_hierarchy_shared",
+    "rootSch": "complex_hierarchy_shared/complex_hierarchy.kicad_sch",
+    "net": null,
+    "schematics": 3,
+    "nested": true
+  },
+  {
+    "case": "component_classes",
+    "rootSch": "component_classes/component_classes.kicad_sch",
+    "net": "component_classes/component_classes.net",
+    "schematics": 1,
+    "nested": false
+  },
+  {
+    "case": "group_bus_matching",
+    "rootSch": "group_bus_matching/group_bus_matching.kicad_sch",
+    "net": "group_bus_matching/group_bus_matching.net",
+    "schematics": 3,
+    "nested": false
+  },
+  {
+    "case": "hierarchical_component_classes",
+    "rootSch": "hierarchical_component_classes/hierarchical_component_classes.kicad_sch",
+    "net": "hierarchical_component_classes/hierarchical_component_classes.net",
+    "schematics": 4,
+    "nested": false
+  },
+  {
+    "case": "hierarchy_aliases",
+    "rootSch": "hierarchy_aliases/hierarchy_aliases.kicad_sch",
+    "net": "hierarchy_aliases/hierarchy_aliases.net",
+    "schematics": 3,
+    "nested": false
+  },
+  {
+    "case": "issue14494",
+    "rootSch": "issue14494/issue14494.kicad_sch",
+    "net": null,
+    "schematics": 2,
+    "nested": false
+  },
+  {
+    "case": "issue14657",
+    "rootSch": "issue14657/issue14657.kicad_sch",
+    "net": "issue14657/issue14657.net",
+    "schematics": 3,
+    "nested": false
+  },
+  {
+    "case": "issue14818",
+    "rootSch": "issue14818/issue14818.kicad_sch",
+    "net": "issue14818/issue14818.net",
+    "schematics": 2,
+    "nested": false
+  },
+  {
+    "case": "issue16003",
+    "rootSch": "issue16003/issue16003.kicad_sch",
+    "net": "issue16003/issue16003.net",
+    "schematics": 3,
+    "nested": false
+  },
+  {
+    "case": "issue16439",
+    "rootSch": "issue16439/issue16439.kicad_sch",
+    "net": "issue16439/issue16439.net",
+    "schematics": 1,
+    "nested": false
+  },
+  {
+    "case": "issue16915",
+    "rootSch": "issue16915/issue16915.kicad_sch",
+    "net": null,
+    "schematics": 1,
+    "nested": false
+  },
+  {
+    "case": "issue24220",
+    "rootSch": "issue24220/issue24220.kicad_sch",
+    "net": null,
+    "schematics": 3,
+    "nested": false
+  },
+  {
+    "case": "issue24330",
+    "rootSch": "issue24330/issue24330.kicad_sch",
+    "net": null,
+    "schematics": 1,
+    "nested": false
+  },
+  {
+    "case": "jumpers",
+    "rootSch": "jumpers/jumpers.kicad_sch",
+    "net": "jumpers/jumpers.net",
+    "schematics": 1,
+    "nested": false
+  },
+  {
+    "case": "legacy_power",
+    "rootSch": "legacy_power/legacy_power.kicad_sch",
+    "net": "legacy_power/legacy_power.net",
+    "schematics": 1,
+    "nested": false
+  },
+  {
+    "case": "legacy_power4",
+    "rootSch": null,
+    "net": "legacy_power4/legacy_power4.net",
+    "schematics": 0,
+    "nested": false,
+    "error": "no .kicad_sch in case (contains only legacy .sch/.pro/.net files)"
+  },
+  {
+    "case": "multinetclasses",
+    "rootSch": "multinetclasses/multinetclasses.kicad_sch",
+    "net": null,
+    "schematics": 1,
+    "nested": false
+  },
+  {
+    "case": "noconnects",
+    "rootSch": "noconnects/noconnects.kicad_sch",
+    "net": "noconnects/noconnects.net",
+    "schematics": 1,
+    "nested": false
+  },
+  {
+    "case": "prefix_bus_alias",
+    "rootSch": "prefix_bus_alias/prefix_bus_alias.kicad_sch",
+    "net": "prefix_bus_alias/prefix_bus_alias.net",
+    "schematics": 3,
+    "nested": false
+  },
+  {
+    "case": "test_global_promotion",
+    "rootSch": "test_global_promotion/test_global_promotion.kicad_sch",
+    "net": "test_global_promotion/test_global_promotion.net",
+    "schematics": 2,
+    "nested": false
+  },
+  {
+    "case": "test_global_promotion_2",
+    "rootSch": "test_global_promotion_2/test_global_promotion_2.kicad_sch",
+    "net": "test_global_promotion_2/test_global_promotion_2.net",
+    "schematics": 2,
+    "nested": false
+  },
+  {
+    "case": "test_hier_no_connect",
+    "rootSch": "test_hier_no_connect/test_hier_no_connect.kicad_sch",
+    "net": "test_hier_no_connect/test_hier_no_connect.net",
+    "schematics": 4,
+    "nested": false
+  },
+  {
+    "case": "test_hier_renaming",
+    "rootSch": "test_hier_renaming/test_hier_renaming.kicad_sch",
+    "net": "test_hier_renaming/test_hier_renaming.net",
+    "schematics": 2,
+    "nested": false
+  },
+  {
+    "case": "test_multiunit_reannotate",
+    "rootSch": "test_multiunit_reannotate/test_multiunit_reannotate.kicad_sch",
+    "net": null,
+    "schematics": 1,
+    "nested": false
+  },
+  {
+    "case": "test_multiunit_reannotate_2",
+    "rootSch": "test_multiunit_reannotate_2/test_multiunit_reannotate_2.kicad_sch",
+    "net": null,
+    "schematics": 1,
+    "nested": false
+  },
+  {
+    "case": "test_multiunit_reannotate_3",
+    "rootSch": "test_multiunit_reannotate_3/test_multiunit_reannotate_3.kicad_sch",
+    "net": null,
+    "schematics": 1,
+    "nested": false
+  },
+  {
+    "case": "test_multiunit_reannotate_4",
+    "rootSch": "test_multiunit_reannotate_4/test_multiunit_reannotate_4.kicad_sch",
+    "net": null,
+    "schematics": 1,
+    "nested": false
+  },
+  {
+    "case": "test_multiunit_reannotate_5",
+    "rootSch": "test_multiunit_reannotate_5/test_multiunit_reannotate_5.kicad_sch",
+    "net": null,
+    "schematics": 1,
+    "nested": false
+  },
+  {
+    "case": "test_multiunit_reannotate_same_value",
+    "rootSch": "test_multiunit_reannotate_same_value/test_multiunit_reannotate_same_value.kicad_sch",
+    "net": null,
+    "schematics": 1,
+    "nested": false
+  },
+  {
+    "case": "top_level_hier_pins",
+    "rootSch": "top_level_hier_pins/top_level_hier_pins.kicad_sch",
+    "net": "top_level_hier_pins/top_level_hier_pins.net",
+    "schematics": 3,
+    "nested": false
+  },
+  {
+    "case": "video",
+    "rootSch": "video/video.kicad_sch",
+    "net": "video/video.net",
+    "schematics": 8,
+    "nested": false
+  },
+  {
+    "case": "weak_vector_bus_disambiguation",
+    "rootSch": "weak_vector_bus_disambiguation/weak_vector_bus_disambiguation.kicad_sch",
+    "net": "weak_vector_bus_disambiguation/weak_vector_bus_disambiguation.net",
+    "schematics": 4,
+    "nested": false
+  }
+]
